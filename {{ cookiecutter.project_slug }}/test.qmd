@@ -1,0 +1,15 @@
+---
+author: "{{ cookiecutter.author}}"
+title: "{{ cookiecutter.project_name }}"
+format: pdf
+---
+
+## Title
+
+Text
+
+```{r}
+print("code")
+```
+
+$$LaTex$$
