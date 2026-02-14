@@ -1,3 +1,3 @@
-This is a template for a a simple quarto markdown document.
+A cookiecutter template for cookiecutter templates????
 
-Hannah Nelson, 2026
+Absolute insanity.

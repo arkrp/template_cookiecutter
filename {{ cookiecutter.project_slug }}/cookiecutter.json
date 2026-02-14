@@ -1,0 +1,4 @@
+{
+    "project_slug": "default_{{ cookiecutter.__project_type_safe }}_project_name",
+    "author": "{{ cookiecutter.author }}"
+}
